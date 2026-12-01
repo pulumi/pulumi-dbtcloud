@@ -37,6 +37,7 @@ namespace Pulumi.DbtCloud
         /// Webhook's ID
         /// </summary>
         [Input("webhookId", required: true)]
+        [Obsolete(@"Use `Id` instead")]
         public string WebhookId { get; set; } = null!;
 
         public GetWebhookArgs()
@@ -51,6 +52,7 @@ namespace Pulumi.DbtCloud
         /// Webhook's ID
         /// </summary>
         [Input("webhookId", required: true)]
+        [Obsolete(@"Use `Id` instead")]
         public Input<string> WebhookId { get; set; } = null!;
 
         public GetWebhookInvokeArgs()
@@ -102,6 +104,7 @@ namespace Pulumi.DbtCloud
         /// <summary>
         /// Webhook's ID
         /// </summary>
+        [Obsolete(@"Use `Id` instead")]
         public readonly string WebhookId;
 
         [OutputConstructor]
@@ -135,7 +138,9 @@ namespace Pulumi.DbtCloud
             Id = id;
             JobIds = jobIds;
             Name = name;
+#pragma warning disable CS0618
             WebhookId = webhookId;
+#pragma warning restore CS0618
         }
     }
 }

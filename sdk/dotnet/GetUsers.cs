@@ -27,8 +27,9 @@ namespace Pulumi.DbtCloud
         ///     // return all users in the dbt Cloud account
         ///     var all = DbtCloud.GetUsers.Invoke();
         /// 
-        ///     var userDetails = .Where(user =&gt; user.Email == "example@amail.com").Select(user =&gt; 
-        ///     {
+        ///     var userDetails = .Where(user =&gt; {
+        ///         return user.Email == "example@amail.com";
+        ///     }).Select(user =&gt; {
         ///         return user;
         ///     }).ToList();
         /// 
@@ -56,8 +57,9 @@ namespace Pulumi.DbtCloud
         ///     // return all users in the dbt Cloud account
         ///     var all = DbtCloud.GetUsers.Invoke();
         /// 
-        ///     var userDetails = .Where(user =&gt; user.Email == "example@amail.com").Select(user =&gt; 
-        ///     {
+        ///     var userDetails = .Where(user =&gt; {
+        ///         return user.Email == "example@amail.com";
+        ///     }).Select(user =&gt; {
         ///         return user;
         ///     }).ToList();
         /// 
@@ -85,8 +87,9 @@ namespace Pulumi.DbtCloud
         ///     // return all users in the dbt Cloud account
         ///     var all = DbtCloud.GetUsers.Invoke();
         /// 
-        ///     var userDetails = .Where(user =&gt; user.Email == "example@amail.com").Select(user =&gt; 
-        ///     {
+        ///     var userDetails = .Where(user =&gt; {
+        ///         return user.Email == "example@amail.com";
+        ///     }).Select(user =&gt; {
         ///         return user;
         ///     }).ToList();
         /// 

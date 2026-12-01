@@ -16,6 +16,7 @@ namespace Pulumi.DbtCloud.Outputs
         /// <summary>
         /// The type of the adapter. 'spark' is deprecated, but still supported for backwards compatibility. For Spark, please use the spark*credential resource. Optional only when semantic*layer_credential is set to true; otherwise, this field is required.
         /// </summary>
+        [Obsolete(@"This field is deprecated and will be removed in a future release. Semantic Layer spark credentials are not supported yet, only databricks is supported.")]
         public readonly string? AdapterType;
         /// <summary>
         /// The catalog where to create models (only for the databricks adapter)
@@ -44,6 +45,7 @@ namespace Pulumi.DbtCloud.Outputs
         /// <summary>
         /// Target name
         /// </summary>
+        [Obsolete(@"This field is deprecated at the environment level (it was never possible to set it in the UI) and will be removed in a future release. Please remove it and set the target name at the job level or leverage environment variables.")]
         public readonly string? TargetName;
         /// <summary>
         /// Token for Databricks user. Consider using `TokenWo` instead, which is not stored in state.
@@ -83,14 +85,18 @@ namespace Pulumi.DbtCloud.Outputs
 
             int? tokenWoVersion)
         {
+#pragma warning disable CS0618
             AdapterType = adapterType;
+#pragma warning restore CS0618
             Catalog = catalog;
             CredentialId = credentialId;
             Id = id;
             ProjectId = projectId;
             Schema = schema;
             SemanticLayerCredential = semanticLayerCredential;
+#pragma warning disable CS0618
             TargetName = targetName;
+#pragma warning restore CS0618
             Token = token;
             TokenWo = tokenWo;
             TokenWoVersion = tokenWoVersion;

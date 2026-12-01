@@ -30,11 +30,9 @@ namespace Pulumi.DbtCloud
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["addOnStates"] = .ToDictionary(item =&gt; {
-        ///             var addOn = item.Value;
+        ///         ["addOnStates"] = .ToDictionary(addOn =&gt; {
         ///             return addOn.Product;
-        ///         }, item =&gt; {
-        ///             var addOn = item.Value;
+        ///         }, addOn =&gt; {
         ///             return addOn.State;
         ///         }),
         ///     };
@@ -63,11 +61,9 @@ namespace Pulumi.DbtCloud
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["addOnStates"] = .ToDictionary(item =&gt; {
-        ///             var addOn = item.Value;
+        ///         ["addOnStates"] = .ToDictionary(addOn =&gt; {
         ///             return addOn.Product;
-        ///         }, item =&gt; {
-        ///             var addOn = item.Value;
+        ///         }, addOn =&gt; {
         ///             return addOn.State;
         ///         }),
         ///     };
@@ -96,11 +92,9 @@ namespace Pulumi.DbtCloud
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["addOnStates"] = .ToDictionary(item =&gt; {
-        ///             var addOn = item.Value;
+        ///         ["addOnStates"] = .ToDictionary(addOn =&gt; {
         ///             return addOn.Product;
-        ///         }, item =&gt; {
-        ///             var addOn = item.Value;
+        ///         }, addOn =&gt; {
         ///             return addOn.State;
         ///         }),
         ///     };

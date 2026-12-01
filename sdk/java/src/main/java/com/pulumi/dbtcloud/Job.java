@@ -77,21 +77,25 @@ import javax.annotation.Nullable;
  *             .runGenerateSources(true)
  *             .targetName("default")
  *             .triggers(JobTriggersArgs.builder()
- * %!v(PANIC=Format method: interface conversion: model.Expression is *model.TemplateExpression, not *model.LiteralValueExpression))
- *                 .scheduleDays(                
- *                     0,
- *                     1,
- *                     2,
- *                     3,
- *                     4,
- *                     5,
- *                     6)
- *                 .scheduleType("days_of_week")
- *                 .scheduleHours(0)
- *                 .build());
+ *                 .github_webhook(false)
+ *                 .git_provider_webhook(false)
+ *                 .schedule(true)
+ *                 .on_merge(false)
+ *                 .build())
+ *             .scheduleDays(            
+ *                 0,
+ *                 1,
+ *                 2,
+ *                 3,
+ *                 4,
+ *                 5,
+ *                 6)
+ *             .scheduleType("days_of_week")
+ *             .scheduleHours(0)
+ *             .build());
  * 
- *             var dailyJobProvisioner0 = new Command("dailyJobProvisioner0", CommandArgs.builder()
- *                 .create("""
+ *         var dailyJobProvisioner0 = new Command("dailyJobProvisioner0", CommandArgs.builder()
+ *             .create("""
  * response=$(curl -s -L -o /dev/null -w }&#92;{@code "%}{{@code http_code}}&#92;{@code " -X POST }&#92;&#92;{@code
  *   -H 'Authorization: Bearer %s' }&#92;&#92;{@code
  *   -H 'Content-Type: application/json' }&#92;&#92;{@code
@@ -106,11 +110,11 @@ import javax.annotation.Nullable;
  *   exit 1
  * fi
  * ", dbtToken,dbtHostUrl,dbtAccountId,dailyJob.id()))
- *                 .build(), CustomResourceOptions.builder()
- *                     .dependsOn(Arrays.asList(dailyJob))
- *                     .build());
+ *             .build(), CustomResourceOptions.builder()
+ *                 .dependsOn(Arrays.asList(dailyJob))
+ *                 .build());
  * 
- *         }}{@code
+ *     }}{@code
  * }}{@code
  * }
  * </pre>

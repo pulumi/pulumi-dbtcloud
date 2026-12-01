@@ -74,6 +74,7 @@ namespace Pulumi.DbtCloud
         /// Whether we should return the public deploy key - (for the `DeployKey` strategy)
         /// </summary>
         [Output("fetchDeployKey")]
+        [Obsolete(@"This field is deprecated and will be removed in a future version of the provider, please remove it from your configuration. The key is always fetched when the clone strategy is `DeployKey`")]
         public Output<bool> FetchDeployKey { get; private set; } = null!;
 
         /// <summary>
@@ -205,6 +206,7 @@ namespace Pulumi.DbtCloud
         /// Whether we should return the public deploy key - (for the `DeployKey` strategy)
         /// </summary>
         [Input("fetchDeployKey")]
+        [Obsolete(@"This field is deprecated and will be removed in a future version of the provider, please remove it from your configuration. The key is always fetched when the clone strategy is `DeployKey`")]
         public Input<bool>? FetchDeployKey { get; set; }
 
         /// <summary>
@@ -291,6 +293,7 @@ namespace Pulumi.DbtCloud
         /// Whether we should return the public deploy key - (for the `DeployKey` strategy)
         /// </summary>
         [Input("fetchDeployKey")]
+        [Obsolete(@"This field is deprecated and will be removed in a future version of the provider, please remove it from your configuration. The key is always fetched when the clone strategy is `DeployKey`")]
         public Input<bool>? FetchDeployKey { get; set; }
 
         /// <summary>

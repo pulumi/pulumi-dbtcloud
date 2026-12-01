@@ -37,6 +37,7 @@ namespace Pulumi.DbtCloud
         /// Whether we should return the public deploy key
         /// </summary>
         [Input("fetchDeployKey")]
+        [Obsolete(@"This field is deprecated and will be removed in a future version of the provider. The key is always fetched when the clone strategy is `DeployKey`")]
         public bool? FetchDeployKey { get; set; }
 
         /// <summary>
@@ -63,6 +64,7 @@ namespace Pulumi.DbtCloud
         /// Whether we should return the public deploy key
         /// </summary>
         [Input("fetchDeployKey")]
+        [Obsolete(@"This field is deprecated and will be removed in a future version of the provider. The key is always fetched when the clone strategy is `DeployKey`")]
         public Input<bool>? FetchDeployKey { get; set; }
 
         /// <summary>
@@ -106,6 +108,7 @@ namespace Pulumi.DbtCloud
         /// <summary>
         /// Whether we should return the public deploy key
         /// </summary>
+        [Obsolete(@"This field is deprecated and will be removed in a future version of the provider. The key is always fetched when the clone strategy is `DeployKey`")]
         public readonly bool FetchDeployKey;
         /// <summary>
         /// Git clone strategy for the repository
@@ -190,7 +193,9 @@ namespace Pulumi.DbtCloud
             AzureActiveDirectoryRepositoryId = azureActiveDirectoryRepositoryId;
             AzureBypassWebhookRegistrationFailure = azureBypassWebhookRegistrationFailure;
             DeployKey = deployKey;
+#pragma warning disable CS0618
             FetchDeployKey = fetchDeployKey;
+#pragma warning restore CS0618
             GitCloneStrategy = gitCloneStrategy;
             GithubInstallationId = githubInstallationId;
             GitlabProjectId = gitlabProjectId;

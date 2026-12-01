@@ -24,6 +24,7 @@ namespace Pulumi.DbtCloud.Outputs
         /// <summary>
         /// [Deprectated - Deferral is now set at the environment level] The ID of the job definition this job defers to
         /// </summary>
+        [Obsolete(@"Deferral is now set at the environment level")]
         public readonly int DeferringJobDefinitionId;
         /// <summary>
         /// The description of the job
@@ -87,6 +88,7 @@ namespace Pulumi.DbtCloud.Outputs
         /// <summary>
         /// [Deprectated - Moved to execution.timeout_seconds] Number of seconds before the job times out
         /// </summary>
+        [Obsolete(@"Moved to execution.timeout_seconds")]
         public readonly int TimeoutSeconds;
         public readonly Outputs.GetJobsJobTriggersResult Triggers;
         /// <summary>
@@ -144,7 +146,9 @@ namespace Pulumi.DbtCloud.Outputs
         {
             DbtVersion = dbtVersion;
             DeferringEnvironmentId = deferringEnvironmentId;
+#pragma warning disable CS0618
             DeferringJobDefinitionId = deferringJobDefinitionId;
+#pragma warning restore CS0618
             Description = description;
             Environment = environment;
             EnvironmentId = environmentId;
@@ -162,7 +166,9 @@ namespace Pulumi.DbtCloud.Outputs
             RunGenerateSources = runGenerateSources;
             Schedule = schedule;
             Settings = settings;
+#pragma warning disable CS0618
             TimeoutSeconds = timeoutSeconds;
+#pragma warning restore CS0618
             Triggers = triggers;
             TriggersOnDraftPr = triggersOnDraftPr;
         }
