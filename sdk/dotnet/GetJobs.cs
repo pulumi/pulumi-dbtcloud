@@ -36,8 +36,9 @@ namespace Pulumi.DbtCloud
         ///         EnvironmentId = 1234,
         ///     });
         /// 
-        ///     var myJobsProd = .Where(job =&gt; job.Environment?.DeploymentType == "production").Select(job =&gt; 
-        ///     {
+        ///     var myJobsProd = .Where(job =&gt; {
+        ///         return job.Environment?.DeploymentType == "production";
+        ///     }).Select(job =&gt; {
         ///         return job;
         ///     }).ToList();
         /// 
@@ -72,8 +73,9 @@ namespace Pulumi.DbtCloud
         ///         EnvironmentId = 1234,
         ///     });
         /// 
-        ///     var myJobsProd = .Where(job =&gt; job.Environment?.DeploymentType == "production").Select(job =&gt; 
-        ///     {
+        ///     var myJobsProd = .Where(job =&gt; {
+        ///         return job.Environment?.DeploymentType == "production";
+        ///     }).Select(job =&gt; {
         ///         return job;
         ///     }).ToList();
         /// 
@@ -108,8 +110,9 @@ namespace Pulumi.DbtCloud
         ///         EnvironmentId = 1234,
         ///     });
         /// 
-        ///     var myJobsProd = .Where(job =&gt; job.Environment?.DeploymentType == "production").Select(job =&gt; 
-        ///     {
+        ///     var myJobsProd = .Where(job =&gt; {
+        ///         return job.Environment?.DeploymentType == "production";
+        ///     }).Select(job =&gt; {
         ///         return job;
         ///     }).ToList();
         /// 

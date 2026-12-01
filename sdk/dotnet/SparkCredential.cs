@@ -88,6 +88,7 @@ namespace Pulumi.DbtCloud
         /// Target name
         /// </summary>
         [Output("targetName")]
+        [Obsolete(@"This field is deprecated at the environment level (it was never possible to set it in the UI) and will be removed in a future release. Please remove it and set the target name at the job level or leverage environment variables.")]
         public Output<string> TargetName { get; private set; } = null!;
 
         /// <summary>
@@ -177,6 +178,7 @@ namespace Pulumi.DbtCloud
         /// Target name
         /// </summary>
         [Input("targetName")]
+        [Obsolete(@"This field is deprecated at the environment level (it was never possible to set it in the UI) and will be removed in a future release. Please remove it and set the target name at the job level or leverage environment variables.")]
         public Input<string>? TargetName { get; set; }
 
         [Input("token")]
@@ -248,6 +250,7 @@ namespace Pulumi.DbtCloud
         /// Target name
         /// </summary>
         [Input("targetName")]
+        [Obsolete(@"This field is deprecated at the environment level (it was never possible to set it in the UI) and will be removed in a future release. Please remove it and set the target name at the job level or leverage environment variables.")]
         public Input<string>? TargetName { get; set; }
 
         [Input("token")]

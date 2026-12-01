@@ -50,8 +50,7 @@ namespace Pulumi.DbtCloud
         ///         ["projectNameDetails"] = projectByName,
         ///         ["filteredProjectsCount"] = filteredProjects.Apply(getProjectsResult =&gt; getProjectsResult.Projects).Length,
         ///         ["filteredProjects"] = filteredProjects.Apply(getProjectsResult =&gt; getProjectsResult.Projects),
-        ///         ["projectNames"] = .Select(project =&gt; 
-        ///         {
+        ///         ["projectNames"] = .Select(project =&gt; {
         ///             return project.Name;
         ///         }).ToList(),
         ///     };
@@ -100,8 +99,7 @@ namespace Pulumi.DbtCloud
         ///         ["projectNameDetails"] = projectByName,
         ///         ["filteredProjectsCount"] = filteredProjects.Apply(getProjectsResult =&gt; getProjectsResult.Projects).Length,
         ///         ["filteredProjects"] = filteredProjects.Apply(getProjectsResult =&gt; getProjectsResult.Projects),
-        ///         ["projectNames"] = .Select(project =&gt; 
-        ///         {
+        ///         ["projectNames"] = .Select(project =&gt; {
         ///             return project.Name;
         ///         }).ToList(),
         ///     };
@@ -150,8 +148,7 @@ namespace Pulumi.DbtCloud
         ///         ["projectNameDetails"] = projectByName,
         ///         ["filteredProjectsCount"] = filteredProjects.Apply(getProjectsResult =&gt; getProjectsResult.Projects).Length,
         ///         ["filteredProjects"] = filteredProjects.Apply(getProjectsResult =&gt; getProjectsResult.Projects),
-        ///         ["projectNames"] = .Select(project =&gt; 
-        ///         {
+        ///         ["projectNames"] = .Select(project =&gt; {
         ///             return project.Name;
         ///         }).ToList(),
         ///     };

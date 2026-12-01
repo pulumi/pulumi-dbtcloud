@@ -311,6 +311,7 @@ namespace Pulumi.DbtCloud
         /// Number of seconds to allow the job to run before timing out. Use execution.timeout_seconds instead.
         /// </summary>
         [Output("timeoutSeconds")]
+        [Obsolete(@"Use execution.timeout_seconds instead")]
         public Output<int> TimeoutSeconds { get; private set; } = null!;
 
         /// <summary>
@@ -580,6 +581,7 @@ namespace Pulumi.DbtCloud
         /// Number of seconds to allow the job to run before timing out. Use execution.timeout_seconds instead.
         /// </summary>
         [Input("timeoutSeconds")]
+        [Obsolete(@"Use execution.timeout_seconds instead")]
         public Input<int>? TimeoutSeconds { get; set; }
 
         /// <summary>
@@ -816,6 +818,7 @@ namespace Pulumi.DbtCloud
         /// Number of seconds to allow the job to run before timing out. Use execution.timeout_seconds instead.
         /// </summary>
         [Input("timeoutSeconds")]
+        [Obsolete(@"Use execution.timeout_seconds instead")]
         public Input<int>? TimeoutSeconds { get; set; }
 
         /// <summary>

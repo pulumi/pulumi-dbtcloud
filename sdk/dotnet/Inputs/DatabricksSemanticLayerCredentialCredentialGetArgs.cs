@@ -16,6 +16,7 @@ namespace Pulumi.DbtCloud.Inputs
         /// The type of the adapter. 'spark' is deprecated, but still supported for backwards compatibility. For Spark, please use the spark*credential resource. Optional only when semantic*layer_credential is set to true; otherwise, this field is required.
         /// </summary>
         [Input("adapterType")]
+        [Obsolete(@"This field is deprecated and will be removed in a future release. Semantic Layer spark credentials are not supported yet, only databricks is supported.")]
         public Input<string>? AdapterType { get; set; }
 
         /// <summary>
@@ -58,6 +59,7 @@ namespace Pulumi.DbtCloud.Inputs
         /// Target name
         /// </summary>
         [Input("targetName")]
+        [Obsolete(@"This field is deprecated at the environment level (it was never possible to set it in the UI) and will be removed in a future release. Please remove it and set the target name at the job level or leverage environment variables.")]
         public Input<string>? TargetName { get; set; }
 
         [Input("token")]

@@ -123,6 +123,7 @@ namespace Pulumi.DbtCloud
         /// Webhook's ID
         /// </summary>
         [Output("webhookId")]
+        [Obsolete(@"Use `Id` instead")]
         public Output<string> WebhookId { get; private set; } = null!;
 
 
@@ -312,6 +313,7 @@ namespace Pulumi.DbtCloud
         /// Webhook's ID
         /// </summary>
         [Input("webhookId")]
+        [Obsolete(@"Use `Id` instead")]
         public Input<string>? WebhookId { get; set; }
 
         public WebhookState()
