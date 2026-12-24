@@ -121,7 +121,7 @@ def get_service_token(service_token_id: Optional[_builtins.int] = None,
         service_token_permissions=pulumi.get(__ret__, 'service_token_permissions'),
         uid=pulumi.get(__ret__, 'uid'))
 def get_service_token_output(service_token_id: pulumi.Input[Optional[_builtins.int]] = None,
-                             service_token_permissions: pulumi.Input[Optional[Optional[Sequence[Union['GetServiceTokenServiceTokenPermissionArgs', 'GetServiceTokenServiceTokenPermissionArgsDict', 'outputs.GetServiceTokenServiceTokenPermissionResult']]]]] = None,
+                             service_token_permissions: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetServiceTokenServiceTokenPermissionArgs', 'GetServiceTokenServiceTokenPermissionArgsDict', 'outputs.GetServiceTokenServiceTokenPermissionResult']]]]] = None,
                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetServiceTokenResult]:
     """
     Use this data source to access information about an existing resource.

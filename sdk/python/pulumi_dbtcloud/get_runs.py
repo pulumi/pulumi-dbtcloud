@@ -79,7 +79,7 @@ def get_runs(filter: Optional[Union['GetRunsFilterArgs', 'GetRunsFilterArgsDict'
     return AwaitableGetRunsResult(
         filter=pulumi.get(__ret__, 'filter'),
         runs=pulumi.get(__ret__, 'runs'))
-def get_runs_output(filter: pulumi.Input[Optional[Optional[Union['GetRunsFilterArgs', 'GetRunsFilterArgsDict', 'outputs.GetRunsFilterResult']]]] = None,
+def get_runs_output(filter: pulumi.Input[Optional[Union['GetRunsFilterArgs', 'GetRunsFilterArgsDict', 'outputs.GetRunsFilterResult']]] = None,
                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRunsResult]:
     """
     Retrieve all runs

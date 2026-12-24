@@ -5713,15 +5713,15 @@ class SnowflakeSemanticLayerCredentialCredentialArgs:
 
 
 class GetJobJobCompletionTriggerConditionArgsDict(TypedDict):
-    job_id: _builtins.int
+    job_id: pulumi.Input[_builtins.int]
     """
     The ID of the job that would trigger this job after completion.
     """
-    project_id: _builtins.int
+    project_id: pulumi.Input[_builtins.int]
     """
     The ID of the project where the trigger job is running in.
     """
-    statuses: Sequence[_builtins.str]
+    statuses: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     List of statuses to trigger the job on.
     """
@@ -5729,13 +5729,13 @@ class GetJobJobCompletionTriggerConditionArgsDict(TypedDict):
 @pulumi.input_type
 class GetJobJobCompletionTriggerConditionArgs:
     def __init__(__self__, *,
-                 job_id: _builtins.int,
-                 project_id: _builtins.int,
-                 statuses: Sequence[_builtins.str]):
+                 job_id: pulumi.Input[_builtins.int],
+                 project_id: pulumi.Input[_builtins.int],
+                 statuses: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.int job_id: The ID of the job that would trigger this job after completion.
-        :param _builtins.int project_id: The ID of the project where the trigger job is running in.
-        :param Sequence[_builtins.str] statuses: List of statuses to trigger the job on.
+        :param pulumi.Input[_builtins.int] job_id: The ID of the job that would trigger this job after completion.
+        :param pulumi.Input[_builtins.int] project_id: The ID of the project where the trigger job is running in.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] statuses: List of statuses to trigger the job on.
         """
         pulumi.set(__self__, "job_id", job_id)
         pulumi.set(__self__, "project_id", project_id)
@@ -5743,71 +5743,71 @@ class GetJobJobCompletionTriggerConditionArgs:
 
     @_builtins.property
     @pulumi.getter(name="jobId")
-    def job_id(self) -> _builtins.int:
+    def job_id(self) -> pulumi.Input[_builtins.int]:
         """
         The ID of the job that would trigger this job after completion.
         """
         return pulumi.get(self, "job_id")
 
     @job_id.setter
-    def job_id(self, value: _builtins.int):
+    def job_id(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "job_id", value)
 
     @_builtins.property
     @pulumi.getter(name="projectId")
-    def project_id(self) -> _builtins.int:
+    def project_id(self) -> pulumi.Input[_builtins.int]:
         """
         The ID of the project where the trigger job is running in.
         """
         return pulumi.get(self, "project_id")
 
     @project_id.setter
-    def project_id(self, value: _builtins.int):
+    def project_id(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "project_id", value)
 
     @_builtins.property
     @pulumi.getter
-    def statuses(self) -> Sequence[_builtins.str]:
+    def statuses(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         List of statuses to trigger the job on.
         """
         return pulumi.get(self, "statuses")
 
     @statuses.setter
-    def statuses(self, value: Sequence[_builtins.str]):
+    def statuses(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "statuses", value)
 
 
 class GetRunsFilterArgsDict(TypedDict):
-    environment_id: NotRequired[_builtins.int]
+    environment_id: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The ID of the environment
     """
-    job_definition_id: NotRequired[_builtins.int]
+    job_definition_id: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The ID of the job definition
     """
-    limit: NotRequired[_builtins.int]
+    limit: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The limit of the runs
     """
-    project_id: NotRequired[_builtins.int]
+    project_id: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The ID of the project
     """
-    pull_request_id: NotRequired[_builtins.int]
+    pull_request_id: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The ID of the pull request
     """
-    status: NotRequired[_builtins.int]
+    status: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The status of the run
     """
-    status_in: NotRequired[_builtins.str]
+    status_in: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The status of the run
     """
-    trigger_id: NotRequired[_builtins.int]
+    trigger_id: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The ID of the trigger
     """
@@ -5815,23 +5815,23 @@ class GetRunsFilterArgsDict(TypedDict):
 @pulumi.input_type
 class GetRunsFilterArgs:
     def __init__(__self__, *,
-                 environment_id: Optional[_builtins.int] = None,
-                 job_definition_id: Optional[_builtins.int] = None,
-                 limit: Optional[_builtins.int] = None,
-                 project_id: Optional[_builtins.int] = None,
-                 pull_request_id: Optional[_builtins.int] = None,
-                 status: Optional[_builtins.int] = None,
-                 status_in: Optional[_builtins.str] = None,
-                 trigger_id: Optional[_builtins.int] = None):
+                 environment_id: pulumi.Input[Optional[_builtins.int]] = None,
+                 job_definition_id: pulumi.Input[Optional[_builtins.int]] = None,
+                 limit: pulumi.Input[Optional[_builtins.int]] = None,
+                 project_id: pulumi.Input[Optional[_builtins.int]] = None,
+                 pull_request_id: pulumi.Input[Optional[_builtins.int]] = None,
+                 status: pulumi.Input[Optional[_builtins.int]] = None,
+                 status_in: pulumi.Input[Optional[_builtins.str]] = None,
+                 trigger_id: pulumi.Input[Optional[_builtins.int]] = None):
         """
-        :param _builtins.int environment_id: The ID of the environment
-        :param _builtins.int job_definition_id: The ID of the job definition
-        :param _builtins.int limit: The limit of the runs
-        :param _builtins.int project_id: The ID of the project
-        :param _builtins.int pull_request_id: The ID of the pull request
-        :param _builtins.int status: The status of the run
-        :param _builtins.str status_in: The status of the run
-        :param _builtins.int trigger_id: The ID of the trigger
+        :param pulumi.Input[_builtins.int] environment_id: The ID of the environment
+        :param pulumi.Input[_builtins.int] job_definition_id: The ID of the job definition
+        :param pulumi.Input[_builtins.int] limit: The limit of the runs
+        :param pulumi.Input[_builtins.int] project_id: The ID of the project
+        :param pulumi.Input[_builtins.int] pull_request_id: The ID of the pull request
+        :param pulumi.Input[_builtins.int] status: The status of the run
+        :param pulumi.Input[_builtins.str] status_in: The status of the run
+        :param pulumi.Input[_builtins.int] trigger_id: The ID of the trigger
         """
         if environment_id is not None:
             pulumi.set(__self__, "environment_id", environment_id)
@@ -5852,115 +5852,115 @@ class GetRunsFilterArgs:
 
     @_builtins.property
     @pulumi.getter(name="environmentId")
-    def environment_id(self) -> Optional[_builtins.int]:
+    def environment_id(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The ID of the environment
         """
         return pulumi.get(self, "environment_id")
 
     @environment_id.setter
-    def environment_id(self, value: Optional[_builtins.int]):
+    def environment_id(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "environment_id", value)
 
     @_builtins.property
     @pulumi.getter(name="jobDefinitionId")
-    def job_definition_id(self) -> Optional[_builtins.int]:
+    def job_definition_id(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The ID of the job definition
         """
         return pulumi.get(self, "job_definition_id")
 
     @job_definition_id.setter
-    def job_definition_id(self, value: Optional[_builtins.int]):
+    def job_definition_id(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "job_definition_id", value)
 
     @_builtins.property
     @pulumi.getter
-    def limit(self) -> Optional[_builtins.int]:
+    def limit(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The limit of the runs
         """
         return pulumi.get(self, "limit")
 
     @limit.setter
-    def limit(self, value: Optional[_builtins.int]):
+    def limit(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "limit", value)
 
     @_builtins.property
     @pulumi.getter(name="projectId")
-    def project_id(self) -> Optional[_builtins.int]:
+    def project_id(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The ID of the project
         """
         return pulumi.get(self, "project_id")
 
     @project_id.setter
-    def project_id(self, value: Optional[_builtins.int]):
+    def project_id(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "project_id", value)
 
     @_builtins.property
     @pulumi.getter(name="pullRequestId")
-    def pull_request_id(self) -> Optional[_builtins.int]:
+    def pull_request_id(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The ID of the pull request
         """
         return pulumi.get(self, "pull_request_id")
 
     @pull_request_id.setter
-    def pull_request_id(self, value: Optional[_builtins.int]):
+    def pull_request_id(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "pull_request_id", value)
 
     @_builtins.property
     @pulumi.getter
-    def status(self) -> Optional[_builtins.int]:
+    def status(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The status of the run
         """
         return pulumi.get(self, "status")
 
     @status.setter
-    def status(self, value: Optional[_builtins.int]):
+    def status(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "status", value)
 
     @_builtins.property
     @pulumi.getter(name="statusIn")
-    def status_in(self) -> Optional[_builtins.str]:
+    def status_in(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The status of the run
         """
         return pulumi.get(self, "status_in")
 
     @status_in.setter
-    def status_in(self, value: Optional[_builtins.str]):
+    def status_in(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "status_in", value)
 
     @_builtins.property
     @pulumi.getter(name="triggerId")
-    def trigger_id(self) -> Optional[_builtins.int]:
+    def trigger_id(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The ID of the trigger
         """
         return pulumi.get(self, "trigger_id")
 
     @trigger_id.setter
-    def trigger_id(self, value: Optional[_builtins.int]):
+    def trigger_id(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "trigger_id", value)
 
 
 class GetServiceTokenServiceTokenPermissionArgsDict(TypedDict):
-    all_projects: _builtins.bool
+    all_projects: pulumi.Input[_builtins.bool]
     """
     Whether or not to apply this permission to all projects for this service token
     """
-    permission_set: _builtins.str
+    permission_set: pulumi.Input[_builtins.str]
     """
     Set of permissions to apply
     """
-    project_id: _builtins.int
+    project_id: pulumi.Input[_builtins.int]
     """
     Project ID to apply this permission to for this service token
     """
-    writable_environment_categories: Sequence[_builtins.str]
+    writable_environment_categories: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     What types of environments to apply Write permissions to.
     Even if Write access is restricted to some environment types, the permission set will have Read access to all environments.
@@ -5972,15 +5972,15 @@ class GetServiceTokenServiceTokenPermissionArgsDict(TypedDict):
 @pulumi.input_type
 class GetServiceTokenServiceTokenPermissionArgs:
     def __init__(__self__, *,
-                 all_projects: _builtins.bool,
-                 permission_set: _builtins.str,
-                 project_id: _builtins.int,
-                 writable_environment_categories: Sequence[_builtins.str]):
+                 all_projects: pulumi.Input[_builtins.bool],
+                 permission_set: pulumi.Input[_builtins.str],
+                 project_id: pulumi.Input[_builtins.int],
+                 writable_environment_categories: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.bool all_projects: Whether or not to apply this permission to all projects for this service token
-        :param _builtins.str permission_set: Set of permissions to apply
-        :param _builtins.int project_id: Project ID to apply this permission to for this service token
-        :param Sequence[_builtins.str] writable_environment_categories: What types of environments to apply Write permissions to.
+        :param pulumi.Input[_builtins.bool] all_projects: Whether or not to apply this permission to all projects for this service token
+        :param pulumi.Input[_builtins.str] permission_set: Set of permissions to apply
+        :param pulumi.Input[_builtins.int] project_id: Project ID to apply this permission to for this service token
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] writable_environment_categories: What types of environments to apply Write permissions to.
                Even if Write access is restricted to some environment types, the permission set will have Read access to all environments.
                The values allowed are `all`, `development`, `staging`, `production` and `other`.
                Not setting a value (or setting an empty list) means the permission set has no Write access to any environment — only Read access. To grant Write access to all environments, set this to `["all"]`.
@@ -5993,43 +5993,43 @@ class GetServiceTokenServiceTokenPermissionArgs:
 
     @_builtins.property
     @pulumi.getter(name="allProjects")
-    def all_projects(self) -> _builtins.bool:
+    def all_projects(self) -> pulumi.Input[_builtins.bool]:
         """
         Whether or not to apply this permission to all projects for this service token
         """
         return pulumi.get(self, "all_projects")
 
     @all_projects.setter
-    def all_projects(self, value: _builtins.bool):
+    def all_projects(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "all_projects", value)
 
     @_builtins.property
     @pulumi.getter(name="permissionSet")
-    def permission_set(self) -> _builtins.str:
+    def permission_set(self) -> pulumi.Input[_builtins.str]:
         """
         Set of permissions to apply
         """
         return pulumi.get(self, "permission_set")
 
     @permission_set.setter
-    def permission_set(self, value: _builtins.str):
+    def permission_set(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "permission_set", value)
 
     @_builtins.property
     @pulumi.getter(name="projectId")
-    def project_id(self) -> _builtins.int:
+    def project_id(self) -> pulumi.Input[_builtins.int]:
         """
         Project ID to apply this permission to for this service token
         """
         return pulumi.get(self, "project_id")
 
     @project_id.setter
-    def project_id(self, value: _builtins.int):
+    def project_id(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "project_id", value)
 
     @_builtins.property
     @pulumi.getter(name="writableEnvironmentCategories")
-    def writable_environment_categories(self) -> Sequence[_builtins.str]:
+    def writable_environment_categories(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         What types of environments to apply Write permissions to.
         Even if Write access is restricted to some environment types, the permission set will have Read access to all environments.
@@ -6040,7 +6040,7 @@ class GetServiceTokenServiceTokenPermissionArgs:
         return pulumi.get(self, "writable_environment_categories")
 
     @writable_environment_categories.setter
-    def writable_environment_categories(self, value: Sequence[_builtins.str]):
+    def writable_environment_categories(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "writable_environment_categories", value)
 
 
