@@ -358,7 +358,7 @@ def get_job(job_completion_trigger_conditions: Optional[Sequence[Union['GetJobJo
         timeout_seconds=pulumi.get(__ret__, 'timeout_seconds'),
         triggers=pulumi.get(__ret__, 'triggers'),
         triggers_on_draft_pr=pulumi.get(__ret__, 'triggers_on_draft_pr'))
-def get_job_output(job_completion_trigger_conditions: pulumi.Input[Optional[Optional[Sequence[Union['GetJobJobCompletionTriggerConditionArgs', 'GetJobJobCompletionTriggerConditionArgsDict', 'outputs.GetJobJobCompletionTriggerConditionResult']]]]] = None,
+def get_job_output(job_completion_trigger_conditions: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetJobJobCompletionTriggerConditionArgs', 'GetJobJobCompletionTriggerConditionArgsDict', 'outputs.GetJobJobCompletionTriggerConditionResult']]]]] = None,
                    job_id: pulumi.Input[Optional[_builtins.int]] = None,
                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetJobResult]:
     """
